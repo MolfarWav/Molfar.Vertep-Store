@@ -18,5 +18,24 @@
       "tags": ["messenger", "forum", "characters"],
       "added": "2026-11-08"
     }
+	,
+  {
+    "id": "mystery",
+    "name": "Mystery",
+    "description": "Murder mysteries where you are the investigator. A detective guides you while the Cases engine builds a new, fair case from a hand-written case file every game: the killer, the weapon, the clues and the false leads change each time. Search, question, press with evidence, and accuse. Two cases included.",
+    "author": "coffeebeans",
+    "repository": "https://github.com/Minimini123456789/mystery",
+    "tags": ["mystery", "detective", "roleplay", "game", "cases"],
+    "added": "2026-12-03"
+  },
+  {
+    "id": "casebook",
+    "name": "Casebook",
+    "description": "Add-on for Mystery: your case file in its own tab. A corkboard with suspects, clue pictures and rumours tied with red string, plus people files, everyone's whereabouts through the night, and a town map. Read only. Requires Mystery.",
+    "author": "coffeebeans",
+    "repository": "https://github.com/Minimini123456789/Casebook",
+    "tags": ["mystery", "detective", "add-on", "casebook"],
+    "added": "2026-12-03"
+  }
   ]
 }
