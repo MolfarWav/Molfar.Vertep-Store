@@ -36,6 +36,15 @@
     "repository": "https://github.com/Minimini123456789/Casebook",
     "tags": ["mystery", "detective", "add-on", "casebook"],
     "added": "2026-12-03"
+  },
+  {
+    "id": "rpg",
+    "name": "RPG (test version)",
+    "description": "Test version. An add-on for Roleplay: character sheets with levels, and turn-based fights with strike zones, guard, injuries and a backpack. The Fight button in a Roleplay chat sends the scene here; the result comes back to the chat as a short summary. Roleplay works fully without it.",
+    "author": "Molfar Vertep",
+    "repository": "https://github.com/MolfarWav/Molfar.Vertep-RPG",
+    "tags": ["rpg", "battle", "add-on", "test"],
+    "added": "2026-12-09"
   }
   ]
 }
