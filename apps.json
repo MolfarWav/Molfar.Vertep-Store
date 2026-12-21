@@ -36,6 +36,15 @@
     "repository": "https://github.com/Minimini123456789/Casebook",
     "tags": ["mystery", "detective", "add-on", "casebook"],
     "added": "2026-12-03"
+  },
+  {
+    "id": "freemarch",
+    "name": "Freemarch",
+    "description": "A strategy and tactics RPG on a world map: a small party, guild work, hex battles, trade, dungeons and a province that lives on without you.",
+    "author": "Molfar Vertep",
+    "repository": "https://github.com/MolfarWav/Molfar.Vertep-Freemarch",
+    "tags": ["game", "rpg", "strategy"],
+    "added": "2026-12-21"
   }
   ]
 }
